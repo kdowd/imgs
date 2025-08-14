@@ -1,0 +1,35 @@
+.offscreen-menu{
+   
+    transform: translateX(-105%);
+    transition: all 1s;
+    background-color:  orangered;
+    min-height: 100vh;
+    width: 45vw;
+
+    ul {
+        padding-top: 100px;
+        margin: 0;
+        list-style-type: none;
+        font-size: 18px;
+
+        li {
+            padding: 12px 6px;
+        }
+    }
+}
+
+.hamburger {
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 5;
+}
+
+div.show-menu{
+ 
+   transform: translateX(0); 
+}
+
+body {
+    margin: 0;
+}

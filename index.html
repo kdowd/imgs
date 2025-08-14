@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+
+    <title>Menu</title>
+    <style>
+      .offscreen-menu {
+        transform: translateX(-105%);
+        transition: all 2s;
+        transition-delay: 2s;
+        background-color: orangered;
+        min-height: 100vh;
+        width: 45vw;
+
+        ul {
+          padding-top: 100px;
+          margin: 0;
+          list-style-type: none;
+          font-size: 18px;
+
+          li {
+            padding: 12px 6px;
+          }
+        }
+
+        @starting-style {
+          transform: translateX(-90%);
+        }
+      }
+
+      .hamburger {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 5;
+      }
+
+      div.show-menu {
+        transform: translateX(0);
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="menu-wrapper">
+      <div class="hamburger">
+        <svg
+          class="menu-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="60px"
+          height="60px"
+          viewBox="0 0 32 32"
+        >
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M5 8h22M5 16h22M5 24h22"
+          />
+        </svg>
+      </div>
+
+      <div class="offscreen-menu hide-menu">
+        <ul>
+          <li><a href="about.html">About</a></li>
+
+          <li>News</li>
+
+          <li>Contact</li>
+
+          <li>Join</li>
+
+          <li>Blog</li>
+        </ul>
+      </div>
+    </div>
+    <script>
+      var hamburgerElement = document.querySelector(".hamburger");
+
+      hamburgerElement.addEventListener("click", onHamburgerClicked);
+
+      function onHamburgerClicked() {
+        var menuElement = document.querySelector(".offscreen-menu");
+
+        menuElement.classList.toggle("show-menu");
+      }
+    </script>
+  </body>
+</html>
