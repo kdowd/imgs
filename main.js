@@ -7,4 +7,5 @@ function onHamburgerClicked(){
     var menuElement = document.querySelector( '.offscreen-menu');
 
     menuElement.classList.toggle('show-menu');
+    // sweet
 }
